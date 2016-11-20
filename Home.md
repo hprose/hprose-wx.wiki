@@ -35,3 +35,9 @@ Hprose 支持众多流行的编程语言，例如：
 如果您改进了代码，并且愿意将它合并到本项目中，你可以使用 github 的 [pull requests](https://github.com/hprose/hprose-wx/pulls) 功能来提交您的修改。
 
 Hprose for 微信小程序专用版跟 Hprose for HTML5 版本非常类似，只是精简掉了微信小程序中不支持的功能和一些不需要的功能（例如 TcpClient），并且增加了专用于微信小程序的功能（promise 版本的 wx API 接口）。因此，具体文档可以参考 [Hprose for HTML5 版本的文档](https://github.com/hprose/hprose-html5/wiki)，这里就不单列了。
+
+这里只列出三篇跟专讲 Hprose for 微信小程序的教程，供大家参考：
+
+* [如何在微信小程序中使用 Hprose（一）](https://my.oschina.net/andot/blog/752919)
+* [如何在微信小程序中使用 Hprose（二）](https://my.oschina.net/andot/blog/788200)
+* [如何在微信小程序中使用 Hprose（三）](https://my.oschina.net/andot/blog/791203)
